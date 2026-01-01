@@ -4,6 +4,7 @@ Races
 * [[Kynari]]
 * [[Quivari]]
 * [[Veldari]]
+* [[Faekind]]
 ***
 Locations
 * [[Western Continent]]
