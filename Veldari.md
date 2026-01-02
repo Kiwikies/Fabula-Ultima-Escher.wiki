@@ -13,8 +13,8 @@ Veldari culture is defined by "Aethel-tech". This technology is powered by the A
 ### Relations with [[Kynari]]
 The relationship between the Veldari and the [[Kynari]] is stained by a history of violence. In their drive for dominance, the Veldari attempted to wipe out the [[Kynari]] people. They ultimately failed in this genocidal campaign, and the two races remain largely at odds—the Veldari representing cold, siphoning industry and the [[Kynari]] representing nomadic, nature-tuned magic.
 
-### Relations with Quivari
+### Relations with [[Quivari]]
 The Veldari are currently the subjects of diplomatic efforts by the [[Quivari]], the insect-like people of the floating islands. The [[Quivari]] hope to unite the Veldari and [[Kynari]] into a peaceful world, though the Veldari’s focus on technological dominance and their unintentional role in the [[Faekind]]’s siphoning plot make this a difficult political challenge.
 
-### Relations with Faekind
+### Relations with [[Faekind]]
 The Veldari share a deep, albeit deceptive, bond with the [[Faekind]], who they know as the Star-seeded. While most Veldari still view the [[Faekind]] as benevolent benefactors who granted them the Aethel-Core, a few high-ranking members know the truth: they are being used. The [[Faekind]] gifted the Veldari technology specifically so the Veldari would expand its use, unintentionally increasing the rate at which the [[Faekind]] can siphon the planet’s magical energy.
