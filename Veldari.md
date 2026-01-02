@@ -9,7 +9,7 @@ Driven by their sudden leap in intelligence, the Veldari established themselves 
 ### Magic and Technology
 Veldari culture is defined by "Aethel-tech". This technology is powered by the Aethel-Core, a device they believe to be a divine gift of power but which is actually a siphoning tool designed to drain Escher’s magic. Unlike the [[Kynari]], who embrace natural magic, the Veldari focus almost exclusively on high-tech solutions. While rare, some of their inventions allow for advanced travel across the continents.
 
-##Relations
+## Relations
 ### Relations with [[Kynari]]
 The relationship between the Veldari and the [[Kynari]] is stained by a history of violence. In their drive for dominance, the Veldari attempted to wipe out the [[Kynari]] people. They ultimately failed in this genocidal campaign, and the two races remain largely at odds—the Veldari representing cold, siphoning industry and the [[Kynari]] representing nomadic, nature-tuned magic.
 
