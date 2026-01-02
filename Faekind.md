@@ -19,8 +19,8 @@ Anti-Rifles: Weapons that harness their nullification field. A shot from an anti
 ## Relations with [[Kynari]]
 The Faekind view the [[Kynari]] as a nuisance to be eradicated or ignored. Because the [[Kynari]] use magic through song and dance—organic, rhythmic expressions of the world—they are the most difficult for Faekind technology to track, but the most vulnerable to the Anti-Aura. The Faekind find the [[Kynari]]'s connection to nature "revolting" and "primitive," and they have no interest in negotiating with what they consider "clay-beasts."
 
-## Relations with Quivari
+## Relations with [[Quivari]]
 The Faekind maintain a tense, deceptive relationship with the [[Quivari]]. Since the [[Quivari]] are politically focused and seek a united world, the Faekind often play into these diplomatic desires to stall for time. They treat the [[Quivari]] with a mock respect, though they secretly covet the [[Quivari]]'s floating islands as perfect locations for high-altitude siphoning spires.
 
-## Relations with Veldari
+## Relations with [[Veldari]]
 The [[Veldari]] are the Faekind’s unwitting puppets. By masquerading as the "Star-seeded," the Faekind convinced the [[Veldari]] to build their entire civilization upon siphoning technology. Most [[Veldari]] still believe the Faekind are their benevolent patrons. However, the Faekind treat the [[Veldari]] as "useful fools," monitoring them closely through the Aethel-Core. Any [[Veldari]] who discovers the truth is usually "silenced" by a Faekind Inquisitor before they can alert the marshlands.
