@@ -1,26 +1,37 @@
-Deep beneath the surface of the fractured world of Escher, the Underworld exists as a sprawling, subterranean mosaic of the cosmos. It is not merely a series of caves, but a collection of planetary fragments that were pulled through space and time and buried during the world's violent formation.
+Deep beneath the Western Continent lies the Underworld, a subterranean mosaic of forgotten worlds. This cavernous expanse is anchored by the Lightning Chasm, which serves as the primary gateway from the surface.
 
-***
-**The Bioluminescent Marsh (Top Left)**
-A humid, glowing wetland filled with strange fungi.
-A small, isolated colony of [[Veldari]] live here, shunning the high-tech lifestyle of their surface cousins to guard ancient, non-siphoning Aethel-tech.
+## Geography
+### The Azure Sump (Northwest)
+A dense, humid mushroom forest dominated by bioluminescent fungi that glow with a rhythmic cerulean light.
 
-**The Luminous Core (Center)**
-This central hub, bathed in light from the surface above, serves as the heart of the cavern.
-Legends say this was where the [[Veldari]] first encountered the [[Faekind]] (Star-seeded) before moving to the marshes. The glowing crystals are thought to be dormant fragments of Aethel-Core material.
+Significance: This area is a primary source of alchemical ingredients for the [[Veldari]], though it is infested with giant spiders and snails that thrive in the damp, glowing air.
 
-**The Volcanic Scar (Top Right)**
-A harsh region where lava flows through the rocky earth.
-The [[Faekind]] have recently established a small outpost here, using the geothermal energy to power a localized siphoning station.
+### The Star-Gaze Garden (North Central)
+Located directly beneath the Lightning Chasm, this field is overgrown with massive, glowing crystals that hum with electrical energy.
 
-**The Petrified Thicket (Middle Right)**
-A dense forest of twisted, stone-like trees.
-The [[Quivari]] have installed small observation spires here to monitor the "Anti-Aura" levels in the Underworld, fearing the [[Faekind]] invasion will eventually reach this deep.
+Significance: The crystals act as natural lightning rods for the chasm above, storing raw energy that rogue [[Veldari]] tinkerers often attempt to harvest illegally.
 
-**The Abyssal Maelpool (Bottom Center)**
-A deep, swirling lake that seems to lead further into the depths.
-This waters here are [[Temporal Ruins]]. Items from other dimensions occasionally wash up on its shores, making it a dangerous but profitable spot for adventures seeking treasure.
+### Ember-Vein Rift (Northeast)
+A harsh, scorched landscape where magma flows freely through jagged rock formations.
 
-**The Desert of Remains (Bottom Right)**
-An arid zone filled with the massive bones of creatures from a long-dead planet.
-Nomadic [[Kynari]] often travel here on spiritual pilgrimages, using the ancient bones as sounding boards for their magical songs to commune with the spirits of the "merged worlds".
+Significance: The intense heat and volcanic activity are being scouted by the [[Faekind]] to establish geothermal siphoning stations, fueled by the anti-aura of their outposts.
+
+### The Abyssal Mere (West)
+A massive, still lake of dark, mineral-rich water that reflects the glowing flora of the cave ceiling.
+
+Significance: This lake is home to elemental water spirits and serves as a vital hidden port for [[Veldari]] rebels who use the waterways to bypass [[Faekind]] rail patrols.
+
+### The Echoing Grove (East)
+An eerie region where the gargantuan, petrified roots of the surface's Great Forest have pierced deep into the earth.
+
+Significance: The [[Kynari]] believe these roots are the "fingers of the world," and they perform sacred dances here to send vibrations up to their kin on the surface.
+
+### Void-Whirl Basin (South)
+A turbulent lake dominated by a massive, permanent vortex that pulls water and debris into an unknown deeper layer of the planet.
+
+Significance: This vortex is a known "Temporal Leak" where artifacts from other dimensions frequently wash up, making the shores a high-conflict zone for bandits and treasure hunters.
+
+### The Ossuary of Aeons (Southeast)
+A vast, arid graveyard filled with the gargantuan skeletons of creatures from worlds that no longer exist.
+
+Significance: The [[Kynari]] use these ancient bones as sounding boards for their magic, while the [[Faekind]] excavate the site for "dead" magical essence trapped within the fossils.
