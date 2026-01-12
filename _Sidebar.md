@@ -15,3 +15,6 @@ Locations
 Marvels
 * [[Temporal Ruins]]
 * [[The Great Line]]
+***
+Characters of Note
+* [[Rupert Nightblade]]
