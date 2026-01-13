@@ -8,9 +8,23 @@
 ***
 **Locations**
 * [[Western Continent]]
+
+   [[The Glimmer-Mire]]
+   
+   [[Iron-Hedge Keep]]
+
+   [[Western Cliffs]]
+
+   [[Lightning Chasm]]
+
 * [[Eastern Continent]]
+
+   [[Oakhaven]]
+
 * [[Higherlands]]
 * [[Underworld]]
+
+[[The Black-Glass Forge]]
 ***
 **Marvels**
 * [[Temporal Ruins]]
