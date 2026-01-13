@@ -19,3 +19,4 @@ Marvels
 Characters of Note
 * [[Rupert Nightblade]]
 * [[Rose Steelstream]]
+* [[Evander Sterling]]
