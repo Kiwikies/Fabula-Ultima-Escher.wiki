@@ -9,7 +9,7 @@
 **Locations**
 * [[Western Continent]]
 
-   [[The Glimmer-Mire]]
+  [[The Glimmer-Mire]]
    
    [[Iron-Hedge Keep]]
 
@@ -22,6 +22,7 @@
    [[Oakhaven]]
 
 * [[Higherlands]]
+
 * [[Underworld]]
 
 [[The Black-Glass Forge]]
