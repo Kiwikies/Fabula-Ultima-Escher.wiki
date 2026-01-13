@@ -18,3 +18,4 @@ Marvels
 ***
 Characters of Note
 * [[Rupert Nightblade]]
+* [[Rose Steelstream]]
