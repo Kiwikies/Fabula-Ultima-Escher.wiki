@@ -17,13 +17,13 @@
 
    [[Lightning Chasm]]
 
-* ###[[Eastern Continent]]
+* ### [[Eastern Continent]]
 
    [[Oakhaven]]
 
-* ###[[Higherlands]]
+* ### [[Higherlands]]
 
-* ###[[Underworld]]
+* ### [[Underworld]]
 
    [[The Black-Glass Forge]]
 ***
