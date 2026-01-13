@@ -20,5 +20,6 @@ Characters of Note
 * [[Enzora Weaver]]
 * [[Evander Sterling]]
 * [[Nina Vesper]]
-* [[Rupert Nightblade]]
 * [[Rose Steelstream]]
+* [[Rupert Nightblade]]
+
