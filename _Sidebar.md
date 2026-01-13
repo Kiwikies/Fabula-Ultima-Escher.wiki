@@ -1,22 +1,22 @@
 [[Home]]
 ***
-Races
+**Races**
 * [[Kynari]]
 * [[Quivari]]
 * [[Veldari]]
 * [[Faekind]]
 ***
-Locations
+**Locations**
 * [[Western Continent]]
 * [[Eastern Continent]]
 * [[Higherlands]]
 * [[Underworld]]
 ***
-Marvels
+**Marvels**
 * [[Temporal Ruins]]
 * [[The Great Line]]
 ***
-Characters of Note
+**Characters of Note**
 * [[Enzora Weaver]]
 * [[Evander Sterling]]
 * [[Nina Vesper]]
