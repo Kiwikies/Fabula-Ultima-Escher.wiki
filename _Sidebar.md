@@ -7,7 +7,7 @@
 * [[Faekind]]
 ***
 **Locations**
-* [[Western Continent]]
+* ### [[Western Continent]]
 
   [[The Glimmer-Mire]]
    
@@ -17,15 +17,15 @@
 
    [[Lightning Chasm]]
 
-* [[Eastern Continent]]
+* ###[[Eastern Continent]]
 
    [[Oakhaven]]
 
-* [[Higherlands]]
+* ###[[Higherlands]]
 
-* [[Underworld]]
+* ###[[Underworld]]
 
-[[The Black-Glass Forge]]
+   [[The Black-Glass Forge]]
 ***
 **Marvels**
 * [[Temporal Ruins]]
