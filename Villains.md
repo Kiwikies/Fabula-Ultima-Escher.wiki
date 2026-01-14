@@ -8,7 +8,7 @@
 >  [[Rose's|Rose Steelstream]] former mentor. A charismatic but corrupt criminal who framed [[Rose|Rose Steelstream]] to cover up his energy-smuggling operation to the [[Faekind]].
 
 **Detective Malakai Thorne**
-> The murderer of [[Nina's|Nina Vesper]] grandfather. He stole the Vesper family’s magical cookbooks to create substances for social control and harm.
+> The murderer of [[Nina's|Nina Vesper]] grandfather. The [[Kynari]] stole the Vesper family’s magical cookbooks to create substances for social control and harm.
 
 **General Vane of the Iron Wing**
 > A [[Faekind]] officer who views pilots as disposable parts. He orchestrated a massacre to test [[Evander’s|Evander Sterling]] psychological limits and now wants his prototype armor back.
