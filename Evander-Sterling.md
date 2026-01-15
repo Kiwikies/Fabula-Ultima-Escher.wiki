@@ -6,4 +6,4 @@ Evander’s obsession with perfection came at a steep price; he lost his money, 
 
 vander left the military after discovering that his commanding officer, General Vane of the Iron Wing, had intentionally targeted his loved one’s district to "test" the psychological breaking point of his Veldari pilots. Vane viewed the pilots as nothing more than biological components for his machines.
 
-Realizing he was a slave to the monsters who occupied his home, Evander turned his shields toward the exit and walked away, deserting his post. He now travels with a heavy heart, vowing to sacrifice his life to protect his new friends, the only family he has left, while staying one step ahead of the relentless General Vane, who wants his prototype armor back.
+Realizing he was a slave to the monsters who occupied his home, Evander turned his shields toward the exit and walked away, deserting his post. He now travels with a heavy heart, vowing to sacrifice his life to protect his new friends, the only family he has left, while staying one step ahead of the relentless General Vane, who wants her prototype armor back.
