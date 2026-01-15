@@ -11,7 +11,7 @@
 > The murderer of [[Nina's|Nina Vesper]] grandfather. The [[Kynari]] stole the Vesper family’s magical cookbooks to create substances for social control and harm.
 
 **General Vane of the Iron Wing**
-> A [[Faekind]] officer who views pilots as disposable parts. He orchestrated a massacre to test [[Evander’s|Evander Sterling]] psychological limits and now wants his prototype armor back.
+> A [[Faekind]] officer who views pilots as disposable parts. She orchestrated a massacre to test [[Evander’s|Evander Sterling]] psychological limits and now wants her prototype armor back.
 
 **Governor Tyran Ballias**
 >The cruel ruler of Oakhaven. He branded [[Enzora|Enzora Weaver]] a heretic to hide his illegal laundering of Aethel-energy.
