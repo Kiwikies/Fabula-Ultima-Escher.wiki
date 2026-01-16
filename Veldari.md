@@ -1,7 +1,7 @@
 The Veldari are one of the few sentient races inhabiting the world of Escher, characterized by their rapid technological advancement and their complex, often tragic, history with the other inhabitants of the shattered world.
 
 ### Origin and Physicality
-The Veldari are an amphibious race of humanoid turle-like creatures. They are native to the marshlands of Escher, a biome well-suited to their semi-aquatic nature. While they began as a simpler species, they underwent a period of rapid intellectual growth after being visited by the beings they knew as the [Star-seeded](Faekind).
+The Veldari are an amphibious race of humanoid Reptile-like creatures. They are native to the marshlands of Escher, a biome well-suited to their semi-aquatic nature. While they began as a simpler species, they underwent a period of rapid intellectual growth after being visited by the beings they knew as the [Star-seeded](Faekind).
 
 ### Culture and Society
 Driven by their sudden leap in intelligence, the Veldari established themselves as the technological dominant force on the planet. Their society is heavily influenced by their reliance on the Aethel-Core, a gift that reshaped their civilization into one of industry and mechanical progress. They are primarily found in the Western Continent and the deep marshes, though their influence spans across the [[Great Line]] train system.
