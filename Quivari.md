@@ -1,7 +1,8 @@
 The Quivari serve as the sophisticated, soaring heart of Escher. While the world below grinds under the boot of the Faekind or clashing ideologies, the Quivari watch from above, attempting to weave the fractured pieces of their world back together.
 
 ### Origin and Physicality
-The Quivari are humanoid, insect-like beings whose ancestors likely hailed from a world of high-altitude forests and thin atmosphere. They possess sleek, chitinous exoskeletons that vary in hue from iridescent greens to deep obsidians. They have four slender arms—the primary pair for delicate tasks and a secondary, smaller pair often used for somatic spell-casting or operating complex machinery. Their large, multifaceted eyes allow them to see into the ultraviolet spectrum, a trait that makes them expert navigators of the shimmering "Aethel-currents" in the sky.
+The Quivari are stout, sky-dwelling Dwarves whose ancestors likely hailed from a world of high-altitude peaks and crystalline caverns. Their bodies are built with the legendary density of their kin, but their skin often has a polished, metallic sheen, ranging from deep bronze to weathered granite. They possess remarkably powerful lungs adapted for the thin atmosphere of the clouds and wide, sure-footed stances that remain unshakeable even on the swaying bridges of their floating homes.
+
 
 ### Culture and Society
 Quivari society is built upon the principle of "The Great Hive-Mind Harmony," though they are individuals with free will. They live in the [[Higherlands]], a continent of floating islands that drift above the clouds. Their cities are masterpieces of architectural grace, carved directly into the floating rock and connected by bridges of solidified light. They are intensely politically focused; their leadership consists of the Council of Chitin, a group of elders who prioritize diplomacy, trade, and the preservation of Escher’s history over territorial conquest.
