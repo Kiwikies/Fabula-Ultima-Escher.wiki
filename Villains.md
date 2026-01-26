@@ -8,7 +8,7 @@
 > A [[Faekind]] specialist hunting [[Enzora|Enzora Weaver]] to harvest her ancient, "illegal" magical signature.
 
 **Detective Malakai Thorne**
-> The murderer of [[Nina's|Nina Vesper]] grandfather. The [[Kynari]] stole the Vesper family’s magical cookbooks to create substances for social control and harm.
+> The murderer of [[Nina's|Nina Vesper]] grandfather. The [[Quivari]] stole the Vesper family’s magical cookbooks to create substances for social control and harm.
 
 **Lord Malakor the Mute**
 >A [[Faekind]] Inquisitor who experiments on [[Veldari]] biology, merging it with "Anti-Rifles" technology. He is currently hunting [[Rupert|Rupert-Nightblade]].
