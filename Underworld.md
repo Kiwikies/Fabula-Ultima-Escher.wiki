@@ -16,7 +16,7 @@ The jagged wounds of the earth where magma bleeds into the cavern floor.
 
 **Discoveries:** Ancient Veldari mining tools; a crystalline flame that never cools.
 
-**Common Elements:** Fire, Earth. **Rare Elements:**##  Light.
+**Common Elements:** Fire, Earth. **Rare Elements:**  Light.
 
 ***
 ### Amber Reach
