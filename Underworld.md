@@ -71,3 +71,21 @@ A region where gravity is light and bioluminescent water flows upward into a swi
 **Discoveries:** A pool of "Liquid Time" used by Quivari; a hidden path to the Rift.
 
 **Common Elements:** Ice, Wind. **Rare Elements:** Bolt.
+
+***
+### The Obsidian Range
+Monolithic towers of black glass that reflect nothing but the darkest fears of those who look.
+
+**Keywords:** Vigilance, reflection, hardness.
+
+**Themes:** The silent watcher, the wall of the world.
+
+**Terrain:** Razor-sharp glass slopes, jagged peaks.
+
+**Travel Roll:** d8.
+
+**Dangers:** The Gargoyle swoops from the dark; glass shards cause deep lacerations.
+
+**Discoveries:** A flawless obsidian mirror; a cache of Veldari plasma cells.
+
+**Common Elements:** Dark, Fire. **Rare Elements:** Bolt.
