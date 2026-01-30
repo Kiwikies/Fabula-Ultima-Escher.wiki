@@ -89,3 +89,46 @@ Monolithic towers of black glass that reflect nothing but the darkest fears of t
 **Discoveries:** A flawless obsidian mirror; a cache of Veldari plasma cells.
 
 **Common Elements:** Dark, Fire. **Rare Elements:** Bolt.
+***
+### The Neon Canopy
+An overgrown jungle of glowing fungi and toxic vines fed by the Faekind’s rift-harvesting runoff.
+
+**Keywords:** Overgrowth, rot, hunger.
+
+**Themes:** Nature’s revenge, the poison of progress.
+
+**Terrain:** Thick vines, boggy soil, giant mushroom caps.
+
+**Travel Roll:** d6.
+
+**Dangers:** The Malboro’s noxious breath; carnivorous spores.
+
+**Discoveries:** A discarded Faekind harvesting drone; rare medicinal herbs.
+
+**Common Elements:** Bolt, Wind. **Rare Elements:** Dark.
+***
+## Verdant Nexus
+The intersection of the Underworld's ley lines, where life grows at an impossible, violent rate.
+
+**Keywords:** Consumption, origin, ferocity.
+
+**Themes:** The apex predator, the raw power of Escher.
+
+**Terrain:** Intertwined roots, massive tunnels, vibration-sensitive soil.
+
+**Travel Roll:** d12 (The terrain shifts constantly).
+
+**Dangers:** The Maw Wurm bursting from the ground; sonic vibrations that deafen.
+
+**Discoveries:** The "Heart of the Cave" (a massive rift crystal); Kynari war paintings.
+
+**Common Elements:** Earth, Bolt. **Rare Elements:** Fire.
+***
+### The Prismatic Shard (Safe-Haven)
+A massive, crystalline spire occupied by the Faekind, acting as the administrative hub for the Underworld.
+
+**Keywords:** Order, oppression, silence.
+
+**Special Trait:** Null-Field. Within the city limits, all Magic and Tech are suppressed by the Faekind’s presence.
+
+**Significance:** This is where players must rely on their wits and physical skills, as their "supernatural" advantages are stripped away.
